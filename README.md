@@ -101,4 +101,4 @@ Kontrolna tabla za praćenje epidemiološke situacije u gradu kroz vizuelne graf
 Da bi JavaFX moduli bili ispravno učitani, unutar vašeg razvojnog okruženja (npr. IntelliJ IDEA, Eclipse ili VS Code) potrebno je u konfiguraciju pokretanja (Run Configuration / VM Options) dodati sljedeće VM argumente sa putanjom do vašeg lokalnog JavaFX SDK-a:
 
 ```json
-"vmArgs": "--module-path /home/svetozar/Projects/JavaFX/javafx-sdk-17.0.19/lib --add-modules javafx.controls,javafx.fxml"
+--module-path /putanja/do/javafx-sdk-17/lib --add-modules javafx.controls,javafx.fxml
