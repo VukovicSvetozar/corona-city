@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import java.lang.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<GridPane alignment="CENTER" prefHeight="700.0" prefWidth="1250.0" styleClass="kontejner" stylesheets="@../style/PregledajStatistickePodatke.css" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.unibl.etf.cc.controller.PregledajStatistickePodatke">
+  <columnConstraints>
+    <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" prefWidth="1100.0" />
+  </columnConstraints>
+  <rowConstraints>
+    <RowConstraints prefHeight="700.0" valignment="CENTER" vgrow="SOMETIMES" />
+  </rowConstraints>
+   <children>
+      <GridPane alignment="CENTER">
+        <columnConstraints>
+          <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints prefHeight="50.0" valignment="CENTER" vgrow="SOMETIMES" />
+          <RowConstraints prefHeight="500.0" valignment="CENTER" vgrow="SOMETIMES" />
+            <RowConstraints prefHeight="150.0" valignment="CENTER" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <HBox alignment="CENTER">
+               <children>
+                  <Label text="Statistički podaci" textAlignment="CENTER" textFill="#a12020">
+                     <font>
+                        <Font name="System Bold Italic" size="18.0" />
+                     </font>
+                  </Label>
+               </children>
+            </HBox>
+            <HBox GridPane.rowIndex="1">
+               <children>
+                  <GridPane alignment="CENTER">
+                    <columnConstraints>
+                      <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" prefWidth="500.0" />
+                      <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" prefWidth="750.0" />
+                    </columnConstraints>
+                    <rowConstraints>
+                      <RowConstraints valignment="CENTER" vgrow="SOMETIMES" />
+                    </rowConstraints>
+                     <children>
+                        <HBox fx:id="hbKontejnerBrojZarazenih" alignment="CENTER">
+                           <GridPane.margin>
+                              <Insets left="50.0" />
+                           </GridPane.margin></HBox>
+                        <GridPane GridPane.columnIndex="1">
+                           <columnConstraints>
+                              <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" prefWidth="350.0" />
+                              <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" prefWidth="400.0" />
+                           </columnConstraints>
+                           <rowConstraints>
+                              <RowConstraints prefHeight="250.0" valignment="CENTER" vgrow="SOMETIMES" />
+                              <RowConstraints prefHeight="250.0" valignment="CENTER" vgrow="SOMETIMES" />
+                           </rowConstraints>
+                           <children>
+                              <HBox fx:id="hbKontejnerPremaStarostiZarazeni" alignment="CENTER" layoutX="270.0" layoutY="10.0" />
+                              <HBox fx:id="hbKontejnerPremaStarostiOporavljeni" alignment="CENTER" GridPane.columnIndex="1">
+                                 <GridPane.margin>
+                                    <Insets right="50.0" />
+                                 </GridPane.margin></HBox>
+                              <HBox fx:id="hbKontejnerPremaPoluZarazeni" alignment="CENTER" GridPane.rowIndex="1" />
+                              <HBox fx:id="hbKontejnerPremaPoluOporavljeni" alignment="CENTER" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                 <GridPane.margin>
+                                    <Insets right="50.0" />
+                                 </GridPane.margin></HBox>
+                           </children>
+                        </GridPane>
+                     </children>
+                  </GridPane>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" spacing="100.0" GridPane.rowIndex="2">
+               <children>
+                  <Button fx:id="btnSacuvajIzvjestaje" alignment="CENTER" contentDisplay="CENTER" maxHeight="70.0" maxWidth="100.0" minHeight="70.0" minWidth="100.0" mnemonicParsing="false" onAction="#sacuvajIzvjestaje" prefHeight="70.0" prefWidth="100.0" styleClass="btnPrikazi" text="Sačuvaj izvještaje" textAlignment="CENTER" wrapText="true">
+                     <graphic>
+                        <ImageView fitHeight="70.0" fitWidth="100.0" pickOnBounds="true" preserveRatio="true" />
+                     </graphic>
+                  </Button>
+                  <Button fx:id="btnIzlaz" alignment="CENTER" contentDisplay="CENTER" maxHeight="70.0" maxWidth="100.0" minHeight="70.0" minWidth="100.0" mnemonicParsing="false" onAction="#izadji" prefHeight="70.0" prefWidth="100.0" styleClass="btnIzadji" text="Izlaz">
+                     <graphic>
+                        <ImageView fitHeight="70.0" fitWidth="100.0" pickOnBounds="true" preserveRatio="true" />
+                     </graphic>
+                  </Button>
+               </children>
+            </HBox>
+         </children>
+      </GridPane>
+   </children>
+</GridPane>

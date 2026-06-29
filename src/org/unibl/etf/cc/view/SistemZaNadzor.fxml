@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.effect.*?>
+<?import java.net.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.input.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+<?import java.lang.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="700.0" prefWidth="1250.0" style="-fx-background-color: SkyBlue;" stylesheets="@../style/SistemZaNadzor.css" xmlns="http://javafx.com/javafx/11" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.unibl.etf.cc.controller.SistemZaNadzor">
+   <children>
+      <GridPane alignment="CENTER" style="-fx-background-color: SkyBlue;">
+        <columnConstraints>
+            <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" prefWidth="150.0" />
+          <ColumnConstraints hgrow="SOMETIMES" prefWidth="400.0" />
+            <ColumnConstraints hgrow="SOMETIMES" prefWidth="700.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints prefHeight="700.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <VBox alignment="TOP_RIGHT" style="-fx-background-color: SkyBlue;" GridPane.columnIndex="1">
+               <children>
+                  <GridPane alignment="CENTER" style="-fx-background-color: SkyBlue;">
+                     <children>
+                        <VBox alignment="CENTER">
+                           <children>
+                              <VBox alignment="CENTER" maxWidth="-Infinity" minWidth="-Infinity" prefHeight="280.0" prefWidth="340.0" style="-fx-background-radius: 15 15 15 15;" styleClass="kontejner">
+                                 <children>
+                                    <TitledPane alignment="CENTER" collapsible="false" contentDisplay="CENTER" maxWidth="320.0" prefHeight="260.0" prefWidth="320.0" text="Pregled simbola">
+                                       <content>
+                                          <AnchorPane style="-fx-background-color: SkyBluE;">
+                                             <children>
+                                                <VBox alignment="CENTER" style="-fx-background-radius: 15 15 15 15;" styleClass="kontejner" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                                   <children>
+                                                      <GridPane>
+                                                        <columnConstraints>
+                                                          <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" />
+                                                        </columnConstraints>
+                                                        <rowConstraints>
+                                                          <RowConstraints prefHeight="35.0" valignment="CENTER" vgrow="SOMETIMES" />
+                                                          <RowConstraints prefHeight="70.0" valignment="CENTER" vgrow="SOMETIMES" />
+                                                          <RowConstraints prefHeight="35.0" valignment="CENTER" vgrow="SOMETIMES" />
+                                                            <RowConstraints prefHeight="70.0" valignment="CENTER" vgrow="SOMETIMES" />
+                                                        </rowConstraints>
+                                                         <children>
+                                                            <HBox alignment="CENTER" spacing="10.0" GridPane.rowIndex="1">
+                                                               <children>
+                                                                  <ImageView fitHeight="35.0" fitWidth="35.0" pickOnBounds="true" preserveRatio="true">
+                                                                     <image>
+                                                                        <Image url="@../../../../../../resources/images/StarijaOsobaMuskarac.png" />
+                                                                     </image></ImageView>
+                                                                  <ImageView fitHeight="35.0" fitWidth="35.0" layoutX="10.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                                                                     <image>
+                                                                        <Image url="@../../../../../../resources/images/StarijaOsobaZena.png" />
+                                                                     </image></ImageView>
+                                                                  <ImageView fitHeight="35.0" fitWidth="35.0" layoutX="10.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                                                                     <image>
+                                                                        <Image url="@../../../../../../resources/images/OdraslaOsobaMuskarac.png" />
+                                                                     </image></ImageView>
+                                                                  <ImageView fitHeight="35.0" fitWidth="35.0" layoutX="10.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                                                                     <image>
+                                                                        <Image url="@../../../../../../resources/images/OdraslaOsobaZena.png" />
+                                                                     </image></ImageView>
+                                                                  <ImageView fitHeight="35.0" fitWidth="35.0" layoutX="45.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                                                                     <image>
+                                                                        <Image url="@../../../../../../resources/images/Djecak.png" />
+                                                                     </image></ImageView>
+                                                                  <ImageView fitHeight="35.0" fitWidth="35.0" layoutX="80.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                                                                     <image>
+                                                                        <Image url="@../../../../../../resources/images/Djevojcica.png" />
+                                                                     </image></ImageView>
+                                                               </children>
+                                                            </HBox>
+                                                            <HBox alignment="CENTER" layoutX="10.0" layoutY="29.0" spacing="10.0" GridPane.rowIndex="3">
+                                                               <children>
+                                                                  <ImageView fitHeight="35.0" fitWidth="35.0" pickOnBounds="true" preserveRatio="true">
+                                                                     <image>
+                                                                        <Image url="@../../../../../../resources/images/Kuca_1.png" />
+                                                                     </image>
+                                                                  </ImageView>
+                                                                  <ImageView fitHeight="35.0" fitWidth="35.0" layoutX="10.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                                                                     <image>
+                                                                        <Image url="@../../../../../../resources/images/Kuca_2.png" />
+                                                                     </image>
+                                                                  </ImageView>
+                                                                  <ImageView fitHeight="35.0" fitWidth="35.0" layoutX="10.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                                                                     <image>
+                                                                        <Image url="@../../../../../../resources/images/Kuca_3.png" />
+                                                                     </image>
+                                                                  </ImageView>
+                                                                  <ImageView fitHeight="35.0" fitWidth="35.0" layoutX="10.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                                                                     <image>
+                                                                        <Image url="@../../../../../../resources/images/Ambulanta.png" />
+                                                                     </image>
+                                                                  </ImageView>
+                                                                  <ImageView fitHeight="35.0" fitWidth="35.0" pickOnBounds="true" preserveRatio="true">
+                                                                     <image>
+                                                                        <Image url="@../../../../../../resources/images/AmbulantnoVoziloJug.png" />
+                                                                     </image>
+                                                                  </ImageView>
+                                                                  <ImageView fitHeight="35.0" fitWidth="35.0" layoutX="45.0" layoutY="10.0" pickOnBounds="true" preserveRatio="true">
+                                                                     <image>
+                                                                        <Image url="@../../../../../../resources/images/KontrolniPunkt.png" />
+                                                                     </image>
+                                                                  </ImageView>
+                                                               </children>
+                                                            </HBox>
+                                                            <HBox alignment="BOTTOM_CENTER" prefHeight="100.0" prefWidth="200.0" GridPane.rowIndex="2">
+                                                               <children>
+                                                                  <Label text="Elementi">
+                                                                     <font>
+                                                                        <Font name="System Bold Italic" size="12.0" />
+                                                                     </font>
+                                                                  </Label>
+                                                               </children>
+                                                            </HBox>
+                                                            <HBox alignment="BOTTOM_CENTER" prefHeight="100.0" prefWidth="200.0">
+                                                               <children>
+                                                                  <Label text="Stanovnici">
+                                                                     <font>
+                                                                        <Font name="System Bold Italic" size="12.0" />
+                                                                     </font>
+                                                                  </Label>
+                                                               </children>
+                                                            </HBox>
+                                                         </children>
+                                                      </GridPane>
+                                                   </children>
+                                                   <padding>
+                                                      <Insets bottom="5.0" top="5.0" />
+                                                   </padding></VBox>
+                                             </children>
+                                          </AnchorPane>
+                                       </content>
+                                       <effect>
+                                          <DisplacementMap>
+                                             <mapData>
+                                                <FloatMap />
+                                             </mapData>
+                                          </DisplacementMap>
+                                       </effect>
+                                       <font>
+                                          <Font name="System Bold Italic" size="12.0" />
+                                       </font>
+                                       <VBox.margin>
+                                          <Insets />
+                                       </VBox.margin>
+                                    </TitledPane>
+                                 </children>
+                              </VBox>
+                           </children>
+                           <padding>
+                              <Insets top="20.0" />
+                           </padding>
+                        </VBox>
+                        <VBox alignment="CENTER" style="-fx-background-color: SkyBlue;" GridPane.rowIndex="1">
+                           <GridPane.margin>
+                              <Insets />
+                           </GridPane.margin>
+                           <children>
+                              <GridPane alignment="CENTER" style="-fx-background-color: SkyBlue;">
+                                 <children>
+                                    <HBox alignment="CENTER" style="-fx-background-color: SkyBlue;">
+                                       <children>
+                                          <GridPane alignment="CENTER" style="-fx-background-color: SkyBlue;">
+                                             <children>
+                                                <HBox alignment="CENTER" style="-fx-background-color: PowderBlue; -fx-background-radius: 10 10 10 10;">
+                                                   <children>
+                                                      <Text fx:id="txtZaustavljanjeSimulacije" strokeType="OUTSIDE" strokeWidth="0.0" text="Text">
+                                                         <font>
+                                                            <Font name="System Bold Italic" size="12.0" />
+                                                         </font>
+                                                      </Text>
+                                                   </children>
+                                                   <opaqueInsets>
+                                                      <Insets />
+                                                   </opaqueInsets>
+                                                   <GridPane.margin>
+                                                      <Insets left="20.0" right="20.0" top="20.0" />
+                                                   </GridPane.margin>
+                                                </HBox>
+                                                <HBox fx:id="zaustaviSimulacijuKontejner" alignment="BOTTOM_CENTER" style="-fx-background-color: SkyBlue;" GridPane.rowIndex="1">
+                                                   <GridPane.margin>
+                                                      <Insets bottom="20.0" />
+                                                   </GridPane.margin></HBox>
+                                             </children>
+                                             <columnConstraints>
+                                                <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" prefWidth="350.0" />
+                                             </columnConstraints>
+                                             <rowConstraints>
+                                                <RowConstraints prefHeight="60.0" vgrow="SOMETIMES" />
+                                                <RowConstraints prefHeight="90.0" valignment="CENTER" vgrow="SOMETIMES" />
+                                             </rowConstraints>
+                                          </GridPane>
+                                       </children>
+                                       <GridPane.margin>
+                                          <Insets />
+                                       </GridPane.margin>
+                                    </HBox>
+                                    <HBox alignment="CENTER" style="-fx-background-color: SkyBlue;" GridPane.rowIndex="1">
+                                       <children>
+                                          <GridPane alignment="CENTER">
+                                            <columnConstraints>
+                                              <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" prefWidth="350.0" />
+                                            </columnConstraints>
+                                            <rowConstraints>
+                                              <RowConstraints valignment="CENTER" vgrow="SOMETIMES" />
+                                            </rowConstraints>
+                                             <children>
+                                                <HBox fx:id="alarmKontejner" alignment="CENTER" />
+                                             </children>
+                                          </GridPane>
+                                       </children></HBox>
+                                 </children>
+                                 <columnConstraints>
+                                    <ColumnConstraints hgrow="SOMETIMES" />
+                                 </columnConstraints>
+                                 <rowConstraints>
+                                    <RowConstraints prefHeight="150.0" valignment="CENTER" vgrow="SOMETIMES" />
+                                    <RowConstraints prefHeight="250.0" valignment="CENTER" vgrow="SOMETIMES" />
+                                 </rowConstraints>
+                              </GridPane>
+                           </children>
+                        </VBox>
+                     </children>
+                     <columnConstraints>
+                        <ColumnConstraints hgrow="SOMETIMES" />
+                     </columnConstraints>
+                     <rowConstraints>
+                        <RowConstraints prefHeight="300.0" vgrow="SOMETIMES" />
+                        <RowConstraints prefHeight="400.0" vgrow="SOMETIMES" />
+                     </rowConstraints>
+                  </GridPane>
+               </children>
+               <padding>
+                  <Insets left="50.0" />
+               </padding>
+            </VBox>
+            <VBox alignment="CENTER" GridPane.columnIndex="2">
+               <children>
+                  <GridPane alignment="CENTER">
+                     <children>
+                        <HBox alignment="CENTER" style="-fx-background-color: SkyBlue;">
+                           <rotationAxis>
+                              <Point3D x="1.0" z="1.0" />
+                           </rotationAxis>
+                           <children>
+                              <GridPane>
+                                <columnConstraints>
+                                  <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" prefWidth="100.0" />
+                                  <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" prefWidth="100.0" />
+                                    <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" prefWidth="100.0" />
+                                    <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" prefWidth="100.0" />
+                                    <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" prefWidth="100.0" />
+                                    <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" prefWidth="100.0" />
+                                </columnConstraints>
+                                <rowConstraints>
+                                  <RowConstraints valignment="CENTER" vgrow="SOMETIMES" />
+                                </rowConstraints>
+                                 <children>
+                                    <Label text="Zaraženo:" textFill="#89181d">
+                                       <font>
+                                          <Font name="Arial Bold Italic" size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <HBox fx:id="kontejnerZarazeni" prefHeight="100.0" prefWidth="200.0" GridPane.columnIndex="1" />
+                                    <Label text="Aktivno:" textFill="#89181d" GridPane.columnIndex="2">
+                                       <font>
+                                          <Font name="Arial Bold Italic" size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <HBox fx:id="kontejnerAktivni" prefHeight="100.0" prefWidth="200.0" GridPane.columnIndex="3" />
+                                    <Label text="Oporavljeno:" textFill="#89181d" GridPane.columnIndex="4">
+                                       <font>
+                                          <Font name="Arial Bold Italic" size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <HBox fx:id="kontejnerOporavljeni" prefHeight="100.0" prefWidth="200.0" GridPane.columnIndex="5" />
+                                 </children>
+                              </GridPane>
+                           </children>
+                           <GridPane.margin>
+                              <Insets bottom="10.0" left="50.0" right="50.0" top="10.0" />
+                           </GridPane.margin>
+                        </HBox>
+                        <HBox fx:id="kontejnerGrada" alignment="CENTER" style="-fx-background-color: SkyBlue;" GridPane.rowIndex="1">
+                           <GridPane.margin>
+                              <Insets />
+                           </GridPane.margin>
+                        </HBox>
+                        <HBox fx:id="porukeKontejner" alignment="CENTER" style="-fx-background-color: DodgerBlue; -fx-background-radius: 15 15 15 15;" GridPane.rowIndex="2">
+                           <GridPane.margin>
+                              <Insets bottom="15.0" left="50.0" right="50.0" top="15.0" />
+                           </GridPane.margin>
+                        </HBox>
+                     </children>
+                     <columnConstraints>
+                        <ColumnConstraints hgrow="SOMETIMES" />
+                     </columnConstraints>
+                     <rowConstraints>
+                        <RowConstraints prefHeight="80.0" vgrow="SOMETIMES" />
+                        <RowConstraints prefHeight="540.0" vgrow="SOMETIMES" />
+                        <RowConstraints prefHeight="80.0" vgrow="SOMETIMES" />
+                     </rowConstraints>
+                  </GridPane>
+               </children>
+            </VBox>
+            <VBox alignment="BOTTOM_CENTER">
+               <children>
+                  <GridPane>
+                    <columnConstraints>
+                      <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" />
+                    </columnConstraints>
+                    <rowConstraints>
+                      <RowConstraints prefHeight="150.0" valignment="CENTER" vgrow="SOMETIMES" />
+                      <RowConstraints prefHeight="100.0" valignment="CENTER" vgrow="SOMETIMES" />
+                        <RowConstraints prefHeight="100.0" valignment="CENTER" vgrow="SOMETIMES" />
+                        <RowConstraints prefHeight="100.0" valignment="CENTER" vgrow="SOMETIMES" />
+                        <RowConstraints prefHeight="100.0" valignment="CENTER" vgrow="SOMETIMES" />
+                        <RowConstraints minHeight="10.0" prefHeight="100.0" valignment="CENTER" vgrow="SOMETIMES" />
+                    </rowConstraints>
+                     <children>
+                        <Button fx:id="btnOmoguciKretanje" mnemonicParsing="false" onAction="#omoguciKretanje" prefHeight="60.0" prefWidth="90.0" styleClass="btnPrikazi" text="Omogući kretanje" textAlignment="CENTER" wrapText="true" GridPane.rowIndex="1">
+                           <padding>
+                              <Insets right="3.0" />
+                           </padding>
+                        </Button>
+                        <Button fx:id="btnZavrsetakSimulacije" mnemonicParsing="false" onAction="#zavrsiSimulaciju" prefHeight="60.0" prefWidth="90.0" styleClass="btnIzadji" text="Završi simulaciju" textAlignment="CENTER" wrapText="true" GridPane.rowIndex="2">
+                           <padding>
+                              <Insets right="3.0" />
+                           </padding>
+                        </Button>
+                        <Button fx:id="btnStanjeAmbulanti" mnemonicParsing="false" onAction="#pregledajStanjeAmbulanti" prefHeight="60.0" prefWidth="90.0" styleClass="btnPrikazi" text="Stanje ambulanti" textAlignment="CENTER" wrapText="true" GridPane.rowIndex="3">
+                           <padding>
+                              <Insets right="3.0" />
+                           </padding>
+                        </Button>
+                        <Button fx:id="btnStatistickiPodaci" mnemonicParsing="false" onAction="#pregledajStatistickePodatke" prefHeight="60.0" prefWidth="90.0" styleClass="btnPrikazi" text="Statistički podaci" textAlignment="CENTER" wrapText="true" GridPane.rowIndex="4">
+                           <padding>
+                              <Insets right="3.0" />
+                           </padding>
+                        </Button>
+                        <HBox fx:id="dugmeKontejner" alignment="CENTER" GridPane.rowIndex="5" />
+                        <VBox>
+                           <children>
+                              <Text fill="#bf5959" rotate="-30.0" stroke="#2fb1bc" strokeLineCap="BUTT" strokeType="OUTSIDE" strokeWidth="2.0" text="Corona" textAlignment="CENTER">
+                                 <font>
+                                    <Font name="Bookman Old Style Bold Italic" size="20.0" />
+                                 </font>
+                                 <VBox.margin>
+                                    <Insets left="25.0" top="45.0" />
+                                 </VBox.margin>
+                              </Text>
+                              <Text fill="#bf5959" rotate="-30.0" stroke="#2fb1bc" strokeLineCap="BUTT" strokeType="OUTSIDE" strokeWidth="2.0" text="City" textAlignment="CENTER">
+                                 <VBox.margin>
+                                    <Insets left="60.0" top="5.0" />
+                                 </VBox.margin>
+                                 <font>
+                                    <Font name="Bookman Old Style Bold Italic" size="20.0" />
+                                 </font>
+                              </Text>
+                           </children>
+                        </VBox>
+                     </children>
+                  </GridPane>
+               </children>
+               <GridPane.margin>
+                  <Insets bottom="25.0" left="10.0" top="25.0" />
+               </GridPane.margin>
+            </VBox>
+         </children>
+      </GridPane>
+   </children>
+</AnchorPane>

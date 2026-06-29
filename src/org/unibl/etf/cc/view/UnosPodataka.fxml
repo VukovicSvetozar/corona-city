@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.*?>
+<?import javafx.geometry.*?>
+<?import java.lang.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500.0" prefWidth="450.0" styleClass="kontejner" stylesheets="@../style/UnosPodataka.css" xmlns="http://javafx.com/javafx/11" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.unibl.etf.cc.controller.UnosPodataka">
+   <children>
+      <VBox alignment="CENTER" prefHeight="500.0" prefWidth="450.0" styleClass="kontejner">
+         <children>
+            <HBox alignment="CENTER" prefHeight="50.0">
+               <children>
+                  <Label alignment="CENTER" contentDisplay="CENTER" focusTraversable="false" prefHeight="50.0" text="Unos podataka" textFill="#b53b3b">
+                     <font>
+                        <Font name="System Bold Italic" size="20.0" />
+                     </font>
+                     <padding>
+                        <Insets top="15.0" />
+                     </padding>
+                  </Label>
+               </children>
+            </HBox>
+            <VBox alignment="CENTER" prefHeight="350.0">
+               <children>
+                  <HBox alignment="CENTER" layoutX="10.0" layoutY="10.0" prefHeight="50.0">
+                     <children>
+                        <HBox alignment="CENTER" prefHeight="50.0" prefWidth="150.0">
+                           <children>
+                              <Label layoutY="4.0" text="Djeca:" GridPane.columnIndex="1">
+                                 <HBox.margin>
+                                    <Insets />
+                                 </HBox.margin>
+                                 <font>
+                                    <Font name="System Bold Italic" size="14.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                           <HBox.margin>
+                              <Insets />
+                           </HBox.margin>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="200.0" spacing="10.0">
+                           <children>
+                              <TextField fx:id="tfDjeca" alignment="CENTER" editable="false" prefHeight="25.0" prefWidth="60.0">
+                                 <HBox.margin>
+                                    <Insets left="15.0" />
+                                 </HBox.margin>
+                              </TextField>
+                              <SplitPane fx:id="spDekrementDjeca" maxHeight="32.0" maxWidth="32.0" minHeight="32.0" minWidth="32.0" prefHeight="32.0" prefWidth="32.0">
+                                 <items>
+                                    <Button fx:id="btnDekrementDjeca" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#smanjiBrojDjece" prefHeight="30.0" prefWidth="30.0" styleClass="btnMinus" text="-">
+                                       <HBox.margin>
+                                          <Insets left="30.0" />
+                                       </HBox.margin>
+                                    </Button>
+                                 </items>
+                                 <HBox.margin>
+                                    <Insets left="30.0" />
+                                 </HBox.margin>
+                              </SplitPane>
+                              <SplitPane fx:id="spInkrementDjeca" maxHeight="32.0" maxWidth="32.0" minHeight="32.0" minWidth="32.0" prefHeight="32.0" prefWidth="32.0">
+                                 <items>
+                                    <Button fx:id="btnInkrementDjeca" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#uvecajBrojDjece" prefHeight="30.0" prefWidth="30.0" styleClass="btnPlus" text="+">
+                                       <HBox.margin>
+                                          <Insets left="10.0" />
+                                       </HBox.margin>
+                                    </Button>
+                                 </items>
+                                 <HBox.margin>
+                                    <Insets left="10.0" />
+                                 </HBox.margin>
+                              </SplitPane>
+                           </children>
+                        </HBox>
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER" layoutX="10.0" layoutY="165.0" prefHeight="50.0">
+                     <children>
+                        <HBox alignment="CENTER" prefHeight="50.0" prefWidth="150.0">
+                           <children>
+                              <Label layoutY="4.0" text="Odrasli:" GridPane.columnIndex="1">
+                                 <font>
+                                    <Font name="System Bold Italic" size="14.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets />
+                                 </HBox.margin>
+                              </Label>
+                           </children>
+                           <HBox.margin>
+                              <Insets />
+                           </HBox.margin>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="200.0" spacing="10.0">
+                           <children>
+                              <TextField fx:id="tfOdrasli" alignment="CENTER" editable="false" prefHeight="25.0" prefWidth="60.0">
+                                 <HBox.margin>
+                                    <Insets left="15.0" />
+                                 </HBox.margin>
+                              </TextField>
+                              <SplitPane fx:id="spDekrementOdrasli" maxHeight="32.0" maxWidth="32.0" minHeight="32.0" minWidth="32.0" prefHeight="32.0" prefWidth="32.0">
+                                 <items>
+                                    <Button fx:id="btnDekrementOdrasli" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#smanjiBrojOdraslihOsoba" prefHeight="30.0" prefWidth="30.0" styleClass="btnMinus" text="-">
+                                       <HBox.margin>
+                                          <Insets left="30.0" />
+                                       </HBox.margin>
+                                    </Button>
+                                 </items>
+                                 <HBox.margin>
+                                    <Insets left="30.0" />
+                                 </HBox.margin>
+                              </SplitPane>
+                              <SplitPane fx:id="spInkrementOdrasli" maxHeight="32.0" maxWidth="32.0" minHeight="32.0" minWidth="32.0" prefHeight="32.0" prefWidth="32.0">
+                                 <items>
+                                    <Button fx:id="btnInkrementOdrasli" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#uvecajBrojOdraslihOsoba" prefHeight="30.0" prefWidth="30.0" styleClass="btnPlus" text="+">
+                                       <HBox.margin>
+                                          <Insets left="10.0" />
+                                       </HBox.margin>
+                                    </Button>
+                                 </items>
+                                 <HBox.margin>
+                                    <Insets left="10.0" />
+                                 </HBox.margin>
+                              </SplitPane>
+                           </children>
+                        </HBox>
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER" layoutX="10.0" layoutY="185.0" prefHeight="50.0">
+                     <children>
+                        <HBox alignment="CENTER" prefHeight="50.0" prefWidth="150.0">
+                           <children>
+                              <Label layoutY="4.0" text="Stari:" GridPane.columnIndex="1">
+                                 <font>
+                                    <Font name="System Bold Italic" size="14.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets />
+                                 </HBox.margin>
+                              </Label>
+                           </children>
+                           <HBox.margin>
+                              <Insets />
+                           </HBox.margin>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="200.0" spacing="10.0">
+                           <children>
+                              <TextField fx:id="tfStari" alignment="CENTER" editable="false" prefHeight="25.0" prefWidth="60.0">
+                                 <HBox.margin>
+                                    <Insets left="15.0" />
+                                 </HBox.margin>
+                              </TextField>
+                              <SplitPane fx:id="spDekrementStari" maxHeight="32.0" maxWidth="32.0" minHeight="32.0" minWidth="32.0" prefHeight="32.0" prefWidth="32.0">
+                                 <items>
+                                    <Button fx:id="btnDekrementStari" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#smanjiBrojStarihOsoba" prefHeight="30.0" prefWidth="30.0" styleClass="btnMinus" text="-">
+                                       <HBox.margin>
+                                          <Insets left="30.0" />
+                                       </HBox.margin>
+                                    </Button>
+                                 </items>
+                                 <HBox.margin>
+                                    <Insets left="30.0" />
+                                 </HBox.margin>
+                              </SplitPane>
+                              <SplitPane fx:id="spInkrementStari" maxHeight="32.0" maxWidth="32.0" minHeight="32.0" minWidth="32.0" prefHeight="32.0" prefWidth="32.0">
+                                 <items>
+                                    <Button fx:id="btnInkrementStari" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#uvecajBrojStarihOsoba" prefHeight="30.0" prefWidth="30.0" styleClass="btnPlus" text="+">
+                                       <HBox.margin>
+                                          <Insets left="10.0" />
+                                       </HBox.margin>
+                                    </Button>
+                                 </items>
+                                 <HBox.margin>
+                                    <Insets left="10.0" />
+                                 </HBox.margin>
+                              </SplitPane>
+                           </children>
+                        </HBox>
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER" layoutX="10.0" layoutY="205.0" prefHeight="50.0">
+                     <children>
+                        <HBox alignment="CENTER" prefHeight="50.0" prefWidth="150.0">
+                           <children>
+                              <Label layoutY="4.0" text="Kuće:" GridPane.columnIndex="1">
+                                 <font>
+                                    <Font name="System Bold Italic" size="14.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets />
+                                 </HBox.margin>
+                              </Label>
+                           </children>
+                           <HBox.margin>
+                              <Insets />
+                           </HBox.margin>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="200.0" spacing="10.0">
+                           <children>
+                              <TextField fx:id="tfKuce" alignment="CENTER" editable="false" prefHeight="25.0" prefWidth="60.0">
+                                 <HBox.margin>
+                                    <Insets left="15.0" />
+                                 </HBox.margin>
+                              </TextField>
+                              <SplitPane fx:id="spDekrementKuce" maxHeight="32.0" maxWidth="32.0" minHeight="32.0" minWidth="32.0" prefHeight="32.0" prefWidth="32.0">
+                                 <items>
+                                    <Button fx:id="btnDekrementKuce" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#smanjiBrojKuca" prefHeight="30.0" prefWidth="30.0" styleClass="btnMinus" text="-">
+                                       <HBox.margin>
+                                          <Insets left="30.0" />
+                                       </HBox.margin>
+                                    </Button>
+                                 </items>
+                                 <HBox.margin>
+                                    <Insets left="30.0" />
+                                 </HBox.margin>
+                              </SplitPane>
+                              <SplitPane fx:id="spInkrementKuce" maxHeight="32.0" maxWidth="32.0" minHeight="32.0" minWidth="32.0" prefHeight="32.0" prefWidth="32.0">
+                                 <items>
+                                    <Button fx:id="btnInkrementKuce" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#uvecajBrojKuca" prefHeight="30.0" prefWidth="30.0" styleClass="btnPlus" text="+">
+                                       <HBox.margin>
+                                          <Insets left="10.0" />
+                                       </HBox.margin>
+                                    </Button>
+                                 </items>
+                                 <HBox.margin>
+                                    <Insets left="10.0" />
+                                 </HBox.margin>
+                              </SplitPane>
+                           </children>
+                        </HBox>
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER" layoutX="10.0" layoutY="225.0" prefHeight="50.0">
+                     <children>
+                        <HBox alignment="CENTER" prefHeight="50.0" prefWidth="150.0">
+                           <children>
+                              <Label layoutY="4.0" text="Kontrolni punktovi:" GridPane.columnIndex="1">
+                                 <font>
+                                    <Font name="System Bold Italic" size="14.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets />
+                                 </HBox.margin>
+                              </Label>
+                           </children>
+                           <HBox.margin>
+                              <Insets />
+                           </HBox.margin>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="200.0" spacing="10.0">
+                           <children>
+                              <TextField fx:id="tfKontrolniPunktovi" alignment="CENTER" editable="false" prefHeight="25.0" prefWidth="60.0">
+                                 <HBox.margin>
+                                    <Insets left="15.0" />
+                                 </HBox.margin>
+                              </TextField>
+                              <SplitPane fx:id="spDekrementKontrolniPunktovi" maxHeight="32.0" maxWidth="32.0" minHeight="32.0" minWidth="32.0" prefHeight="32.0" prefWidth="32.0">
+                                 <items>
+                                    <Button fx:id="btnDekrementKontrolniPunktovi" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#smanjiBrojKontrolnihPunktova" prefHeight="30.0" prefWidth="30.0" styleClass="btnMinus" text="-">
+                                       <HBox.margin>
+                                          <Insets left="30.0" />
+                                       </HBox.margin>
+                                    </Button>
+                                 </items>
+                                 <HBox.margin>
+                                    <Insets left="30.0" />
+                                 </HBox.margin>
+                              </SplitPane>
+                              <SplitPane fx:id="spInkrementKontrolniPunktovi" maxHeight="32.0" maxWidth="32.0" minHeight="32.0" minWidth="32.0" prefHeight="32.0" prefWidth="32.0">
+                                 <items>
+                                    <Button fx:id="btnInkrementKontrolniPunktovi" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#uvecajBrojKontrolnihPunktova" prefHeight="30.0" prefWidth="30.0" styleClass="btnPlus" text="+">
+                                       <HBox.margin>
+                                          <Insets left="10.0" />
+                                       </HBox.margin>
+                                    </Button>
+                                 </items>
+                                 <HBox.margin>
+                                    <Insets left="10.0" />
+                                 </HBox.margin>
+                              </SplitPane>
+                           </children>
+                        </HBox>
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER" layoutX="10.0" layoutY="245.0" prefHeight="50.0">
+                     <children>
+                        <HBox alignment="CENTER" prefHeight="50.0" prefWidth="150.0">
+                           <children>
+                              <Label layoutY="4.0" text="Ambulantna vozila:" GridPane.columnIndex="1">
+                                 <font>
+                                    <Font name="System Bold Italic" size="14.0" />
+                                 </font>
+                                 <HBox.margin>
+                                    <Insets />
+                                 </HBox.margin>
+                              </Label>
+                           </children>
+                           <HBox.margin>
+                              <Insets />
+                           </HBox.margin>
+                        </HBox>
+                        <HBox alignment="CENTER_LEFT" prefHeight="50.0" prefWidth="200.0" spacing="10.0">
+                           <children>
+                              <TextField fx:id="tfAmbulantnaVozila" alignment="CENTER" editable="false" prefHeight="25.0" prefWidth="60.0">
+                                 <HBox.margin>
+                                    <Insets left="15.0" />
+                                 </HBox.margin>
+                              </TextField>
+                              <SplitPane fx:id="spDekrementAmbulantnaVozila" maxHeight="32.0" maxWidth="32.0" minHeight="32.0" minWidth="32.0" prefHeight="32.0" prefWidth="32.0">
+                                 <items>
+                                    <Button fx:id="btnDekrementAmbulantnaVozila" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#smanjiBrojAmbulantnihVozila" prefHeight="30.0" prefWidth="30.0" styleClass="btnMinus" text="-">
+                                       <HBox.margin>
+                                          <Insets left="30.0" />
+                                       </HBox.margin>
+                                    </Button>
+                                 </items>
+                                 <HBox.margin>
+                                    <Insets left="30.0" />
+                                 </HBox.margin>
+                              </SplitPane>
+                              <SplitPane fx:id="spInkrementAmbulantnaVozila" maxHeight="32.0" maxWidth="32.0" minHeight="32.0" minWidth="32.0" prefHeight="32.0" prefWidth="32.0">
+                                 <items>
+                                    <Button fx:id="btnInkrementAmbulantnaVozila" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#uvecajBrojAmbulantnihVozila" prefHeight="30.0" prefWidth="30.0" styleClass="btnPlus" text="+">
+                                       <HBox.margin>
+                                          <Insets left="10.0" />
+                                       </HBox.margin>
+                                    </Button>
+                                 </items>
+                                 <HBox.margin>
+                                    <Insets left="10.0" />
+                                 </HBox.margin>
+                              </SplitPane>
+                           </children>
+                        </HBox>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <HBox alignment="TOP_CENTER" prefHeight="100.0" spacing="30.0">
+               <children>
+                  <Button fx:id="btnStart" alignment="CENTER" contentDisplay="CENTER" focusTraversable="false" mnemonicParsing="false" onAction="#pokreni" prefHeight="50.0" prefWidth="100.0" styleClass="btnStart" text="Start" textAlignment="CENTER" textFill="#855e11">
+                     <font>
+                        <Font name="System Bold Italic" size="18.0" />
+                     </font>
+                     <HBox.margin>
+                        <Insets />
+                     </HBox.margin>
+                  </Button>
+                  <Button fx:id="btnIzlaz" mnemonicParsing="false" onAction="#izadji" prefHeight="50.0" prefWidth="100.0" styleClass="btnIzadji" text="Izlaz" />
+               </children>
+               <VBox.margin>
+                  <Insets />
+               </VBox.margin>
+               <padding>
+                  <Insets top="10.0" />
+               </padding>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
