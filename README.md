@@ -12,8 +12,8 @@
 **Corona City** je napredna desktop aplikacija za simulaciju, upravljanje i koordinaciju sistema za nadzor stanovništva nakon pojave fiktivnog virusa *JavaKov-20*.
 Aplikacija demonstrira praktičnu primjenu naprednih koncepata objektno-orijentisanog programiranja, konkurentnog programiranja (višenitnosti), kompleksnih mehanizama sinhronizacije niti, reaktivnog nadgledanja fajl sistema, te perzistencije i serijalizacije podataka u Javi.
 <div align="center">
-  <img src="assets/1.png" width="30%" alt="Simulacija u radu - detalj 1">&nbsp;
-  <img src="assets/3.png" width="36%" alt="Simulacija u radu - detalj 2">
+  <img src="assets/1.png" width="32%" alt="Simulacija u radu - detalj 1">&nbsp;
+  <img src="assets/3.png" width="38%" alt="Simulacija u radu - detalj 2">
 </div>
 
 ---
@@ -45,7 +45,7 @@ Aplikacija demonstrira praktičnu primjenu naprednih koncepata objektno-orijenti
 
 ---
 
-## Pregled Grafičkog Interfejsa (GUI)
+##  📸 Pregled Grafičkog Interfejsa (GUI)
 
 Aplikacija posjeduje bogat i interaktivan grafički interfejs izgrađen pomoću **JavaFX** biblioteke. Moduli prate cjelokupan životni ciklus simulacije:
 
@@ -53,7 +53,7 @@ Aplikacija posjeduje bogat i interaktivan grafički interfejs izgrađen pomoću 
 Primarna forma koja se prikazuje korisniku odmah po pokretanju aplikacije. Služi kao kontrolna tabla za definisanje parametara simulacije. Klikom na dugme „START" pokreće se pozadinski algoritam za popunjavanje kvadratne matrice grada i otvara se glavna forma sistema za nadzor.
 
 <div align="center">
-  <img src="assets/2.png" width="400" alt="Forma za unos podataka">
+  <img src="assets/2.png" width="450" alt="Forma za unos podataka">
 </div>
 
 ### 2. Glavni prozor sistema za nadzor
@@ -62,22 +62,22 @@ Centralni ekran simulacije koji se dinamički generiše na osnovu prethodno unes
 * **Upravljački panel (Desna strana):** Sadrži tekstualnu konzolu koja u realnom vremenu ispisuje logove sistema (detekciju povišene temperature, generisanje alarma i rute vozila). Ispod konzole se nalaze interaktivna kontrolna dugmad za koordinaciju vozila, otvaranje dodatnih modula (ambulante, statistika) i upravljanje stanjem simulacije (zamrzavanje/serijalizacija).
 
 <div align="center">
-  <img src="assets/3.png" width="49%" alt="Glavni prikaz simulacije - Početak rada">
-  <img src="assets/4.png" width="49%" alt="Glavni prikaz simulacije - Detekcija i alarmi">
+  <img src="assets/3.png" width="700" alt="Glavni prikaz simulacije - Početak rada">
+  <img src="assets/4.png" width="700" alt="Glavni prikaz simulacije - Detekcija i alarmi">
 </div>
 
 ### 3. Pregled stanja kapaciteta ambulanti
 Poseban prozor koji nadziraču pruža jasan uvid u operativno stanje medicinskih ustanova. Prikazuje se trenutni broj zauzetih i slobodnih mjesta u svakoj od četiri ugaone ambulante. Ukoliko sistem signalizira da su kapaciteti popunjeni, na ovoj formi se aktivira opcija za kreiranje i postavljanje novih ambulantnih objekata na mapi.
 
 <div align="center">
-  <img src="assets/5.png" width="450" alt="Pregled stanja ambulanti">
+  <img src="assets/5.png" width="700" alt="Pregled stanja ambulanti">
 </div>
 
 ### 4. Statistički podaci i analitika
 Kontrolna tabla za praćenje epidemiološke situacije u gradu kroz vizuelne grafikone. Modul prikazuje odnos broja zaraženih i oporavljenih lica, distribuciju oboljelih po polovima, kao i analitiku po starosnim kategorijama stanovništva. Na dnu forme pozicionirano je dugme za automatsko generisanje i preuzimanje kompletnog izvještaja u CSV formatu.
 
 <div align="center">
-  <img src="assets/6.png" width="450" alt="Statistički podaci i grafikoni">
+  <img src="assets/6.png" width="700" alt="Statistički podaci i grafikoni">
 </div>
 
 ---
@@ -91,7 +91,7 @@ Kontrolna tabla za praćenje epidemiološke situacije u gradu kroz vizuelne graf
 
 ---
 
-## Konfiguracija VM argumenata u razvojnom okruženju (IDE)
+## 🚀 Kako pokrenuti projekat lokalno
 
 ### Preduslovi
 * Instaliran **Java 17 JDK**.
